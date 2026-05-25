@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    background: linear-gradient(135deg, #0f0f1a, #161625, #09090f);
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: white;
+  }
+  
+  a {
+    text-decoration: none;
+  }
+  .home-page {
+    padding: 40px 60px;
+  }
+  
+  .hero {
+    text-align: center;
+    padding: 60px 20px;
+  }
+  
+  .hero h1 {
+    font-size: 56px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    background: linear-gradient(to right, white, #a78bfa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .hero p {
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.65);
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  @media (max-width: 1024px) {
+    .home-page {
+      padding: 30px;
+    }
+  
+    .hero h1 {
+      font-size: 42px;
+    }
+  
+    .hero p {
+      font-size: 16px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .home-page {
+      padding: 20px;
+    }
+  
+    .hero {
+      padding: 40px 10px;
+    }
+  
+    .hero h1 {
+      font-size: 34px;
+      line-height: 1.3;
+    }
+  
+    .hero p {
+      font-size: 15px;
+      padding: 0 10px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .hero h1 {
+      font-size: 28px;
+    }
+  
+    .hero p {
+      font-size: 14px;
+    }
+  }
+  .loader-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 300px;
+  }
+  
+  .loader {
+    width: 70px;
+    height: 70px;
+    border: 6px solid rgba(255, 255, 255, 0.08);
+    border-top: 6px solid #7c3aed;
+    border-radius: 50%;
+    animation: spin 0.9s linear infinite;
+    box-shadow: 0 0 30px rgba(124, 58, 237, 0.35);
+  }
+  
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
